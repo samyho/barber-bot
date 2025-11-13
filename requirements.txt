@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 python-telegram-bot==21.4
+=======
+python-telegram-bot==21.4
+>>>>>>> 0a0f5ec446391442c6d810f7e5d89d5df6bd228f
